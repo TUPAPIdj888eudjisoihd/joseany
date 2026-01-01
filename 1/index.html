@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Feliz Cumpleaños</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- FUEGOS ARTIFICIALES -->
+<canvas id="fireworks"></canvas>
+
+<!-- CONFETTI -->
+<div class="confetti left"></div>
+<div class="confetti right"></div>
+
+<!-- AUDIO -->
+<audio id="music" src="song/LAS MAÑANITAS - Vicente Fernández (LETRA) - Vicente Fernández Para Siempre (2).mp3"></audio>
+
+<!-- INICIO -->
+<section id="inicio" class="active">
+    <h1>Feliz Cumpleaños 🎂</h1>
+
+    <div class="cake-wrapper">
+        <div class="cake-inner" id="cake">
+            <div class="candle">
+                <div class="flame"></div>
+            </div>
+
+            <div class="icing">
+                <span class="drip"></span>
+                <span class="drip"></span>
+                <span class="drip"></span>
+                <span class="drip"></span>
+            </div>
+
+            <div class="layer top"></div>
+            <div class="layer middle"></div>
+            <div class="layer base"></div>
+        </div>
+    </div>
+
+    <button onclick="go('menu')">Iniciar</button>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2>Elige una sección 💕</h2>
+    <button onclick="go('carta')">💌 Carta</button>
+    <button onclick="go('cancion')">🎵 Canción</button>
+    <button onclick="go('foto')">📸 Foto</button>
+</section>
+
+<!-- CARTA -->
+<section id="carta">
+    <button class="home" onclick="go('menu')">🏠</button>
+    <h2>Carta</h2>
+    <p class="long">Hoy no es un día cualquiera. Es uno de esos días que se sienten distintos desde que comienza, como si el aire tuviera un brillo especial y el corazón supiera que hay algo que celebrar. Hoy se celebra la existencia de alguien que, incluso sin darse cuenta, deja huella en todo lo que toca.
+
+Que este nuevo ciclo llegue con calma para el alma, con motivos para sonreír incluso en los días grises, y con la fuerza necesaria para seguir avanzando cuando el camino se vuelva difícil. Que nunca falten los sueños, esos que nacen en silencio pero que tienen el poder de iluminarlo todo, ni el valor para perseguirlos sin miedo.
+
+Ojalá cada paso esté acompañado de aprendizajes, de momentos que se queden guardados para siempre, y de personas que aporten luz, paz y sinceridad. Que la risa siga siendo refugio, que los abrazos sigan siendo hogar, y que cada pequeño logro sea reconocido como la gran victoria que realmente es..</p>
+</section>
+
+<!-- CANCIÓN -->
+<section id="cancion">
+    <button class="home" onclick="go('menu')">🏠</button>
+    <h2>Dedicatoria de Canción</h2>
+
+    <p class="long">
+        Cada nota está dedicada con amor.
+    </p>
+
+    <button id="musicBtn" class="music-btn">▶ Reproducir canción</button>
+</section>
+
+
+<!-- FOTO -->
+<section id="foto">
+    <button class="home" onclick="go('menu')">🏠</button>
+    <h2>Un recuerdo</h2>
+    <div class="photo-box">
+        <div class="photo"></div>
+        <div class="long">de tu mami
+            llenaste mi vida de un amor que no conocía. Desde entonces, cada paso que has dado, cada caída y cada logro, ha sido motivo de orgullo y aprendizaje para mí. Verte crecer, cambiar y descubrir quién eres ha sido uno de los regalos más grandes que la vida me ha dado.
+
+Quiero que recuerdes siempre que no importa cuánto cambie el tiempo ni qué tan lejos te lleve el camino, aquí hay un corazón que late por ti, que se preocupa, que confía y que cree profundamente en todo lo que eres capaz de lograr. No tienes que ser perfecto, solo tienes que ser tú, porque eso siempre ha sido suficiente.
+
+Deseo que la vida te trate con suavidad, pero cuando no lo haga, que encuentres dentro de ti la fuerza para levantarte. Que nunca dudes de tu valor, ni siquiera en los días en que todo parezca cuesta arriba. Cada sueño que guardas es importante, cada lágrima tiene sentido, y cada sonrisa tuya ilumina más de lo que imaginas.
+
+Gracias por existir, por enseñarme a amar sin medida y por dar sentido a cada día. Hoy, más que celebrar un cumpleaños, celebro la persona en la que te has convertido y todo lo hermoso que aún está por venir.
+
+Feliz cumpleaños, con todo mi amor.
+Siempre estaré aquí, en cada paso, en cada silencio y en cada abrazo que necesites. 💐🎂
+        </div>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,248 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* BODY */
+body{
+    background:linear-gradient(135deg,#ffc0cb,#ff9acb);
+    min-height:100vh;
+    overflow:hidden;
+}
+
+/* SECCIONES */
+section{
+    display:none;
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    padding:40px;
+    position:relative;
+    z-index:2;
+}
+.active{
+    display:block;
+}
+
+/* BOTONES GENERALES */
+button{
+    background:#ff4d94;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    font-size:18px;
+    cursor:pointer;
+    margin:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
+    transition:transform .3s;
+}
+button:hover{
+    transform:scale(1.08);
+}
+
+/* BOTÓN CASA */
+.home{
+    position:fixed;
+    top:20px;
+    left:20px;
+    z-index:5;
+}
+
+/* BOTÓN MÚSICA (DEBAJO DEL TEXTO) */
+.music-btn{
+    display:block;
+    margin:30px auto 0 auto;
+    padding:14px 32px;
+    font-size:17px;
+}
+
+/* TEXTO */
+h1{
+    font-size:48px;
+    color:#b30059;
+    text-shadow:2px 2px white;
+}
+h2{
+    color:#b30059;
+    margin-bottom:20px;
+}
+
+.long{
+    background:#ffe4ef;
+    padding:25px;
+    border-radius:20px;
+    max-width:600px;
+    margin:20px auto 0 auto;
+    text-align:justify;
+}
+
+/* PASTEL */
+.cake-wrapper{
+    display:flex;
+    justify-content:center;
+    margin:40px 0;
+}
+.cake-inner{
+    width:260px;
+    position:relative;
+    transition:transform 1s ease-in-out;
+}
+.layer{
+    height:70px;
+    border-radius:15px;
+    background:linear-gradient(#ffb6c1,#ff69b4);
+    margin-top:10px;
+    box-shadow:0 8px 0 #e75480;
+}
+.layer.top{width:180px;margin:auto;}
+.layer.middle{width:220px;margin:auto;}
+.layer.base{width:260px;}
+
+.icing{
+    position:absolute;
+    top:50px;
+    width:100%;
+    height:25px;
+    background:white;
+    border-radius:20px;
+}
+.drip{
+    position:absolute;
+    width:16px;
+    height:30px;
+    background:white;
+    top:15px;
+    border-radius:0 0 10px 10px;
+}
+.drip:nth-child(1){left:30px;}
+.drip:nth-child(2){left:90px;}
+.drip:nth-child(3){left:150px;}
+.drip:nth-child(4){left:200px;}
+
+.candle{
+    width:12px;
+    height:45px;
+    background:linear-gradient(red,orange);
+    margin:auto;
+    position:relative;
+    border-radius:6px;
+}
+.flame{
+    width:14px;
+    height:14px;
+    background:radial-gradient(circle,yellow,orange,red);
+    border-radius:50%;
+    position:absolute;
+    top:-16px;
+    left:-1px;
+}
+
+/* CONFETTI LATERAL */
+.confetti{
+    position:fixed;
+    top:0;
+    width:80px;
+    height:100vh;
+    background:repeating-linear-gradient(
+        45deg,
+        #ff69b4,
+        #ff69b4 10px,
+        #ffd1dc 10px,
+        #ffd1dc 20px
+    );
+    opacity:0.25;
+    z-index:1;
+}
+.confetti.left{left:0;}
+.confetti.right{right:0;}
+
+/* FUEGOS ARTIFICIALES */
+#fireworks{
+    position:fixed;
+    inset:0;
+    z-index:0;
+}
+
+/* FOTO */
+.photo-box{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+.photo{
+    width:200px;
+    height:260px;
+    background-image:url("img/descargar.jpg"); /* 👈 TU IMAGEN */
+    background-size:cover;
+    background-position:center;
+    border-radius:25px;
+    box-shadow:
+        0 0 15px rgba(255,105,180,.7),
+        0 0 30px rgba(255,182,193,.6);
+    cursor:pointer;
+    transition:
+        transform .5s ease,
+        box-shadow .5s ease;
+    animation:float 3s ease-in-out infinite;
+}
+
+/* Imagen agrandada */
+.photo.zoom{
+    transform:scale(1.25);
+    box-shadow:
+        0 0 25px rgba(255,20,147,.9),
+        0 0 50px rgba(255,182,193,.9);
+    animation:none;
+}
+
+/* Animación flotante */
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-12px);}
+    100%{transform:translateY(0);}
+}
+/* ===============================
+   SCROLL EN SECCIONES
+================================ */
+section{
+    max-height:100vh;
+    overflow-y:auto;
+    padding-bottom:60px;
+}
+
+/* ===============================
+   BARRA DE SCROLL PERSONALIZADA
+================================ */
+
+/* Chrome, Edge, Safari */
+section::-webkit-scrollbar{
+    width:10px;
+}
+
+section::-webkit-scrollbar-track{
+    background:rgba(255,255,255,0.2);
+    border-radius:10px;
+}
+
+section::-webkit-scrollbar-thumb{
+    background:#ff69b4;
+    border-radius:10px;
+}
+
+section::-webkit-scrollbar-thumb:hover{
+    background:#ff1493;
+}
+
+/* Firefox */
+section{
+    scrollbar-width:thin;
+    scrollbar-color:#ff69b4 rgba(255,255,255,0.2);
+}
+
+
+
